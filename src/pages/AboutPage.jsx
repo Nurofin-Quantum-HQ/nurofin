@@ -20,9 +20,9 @@ const leadership = [
 const team = [
   {
     name: 'Pranesh',
-    role: 'Backend & Architecture',
+    role: 'Tech Lead',
     photo: '/images/team/pranesh.jpg',
-    bio: 'Leads development of Nurofin\'s core financial infrastructure — building a secure, scalable backend for high-volume transactions. Architected the AI-driven NLP rule engine that powers intelligent transaction routing.',
+    bio: 'Tech Lead at Nurofin. Architects the systems behind our products and keeps them fast, secure, and built to scale — turning complex payment flows into reliable infrastructure.',
   },
   {
     name: 'Harshini',
@@ -31,10 +31,10 @@ const team = [
     bio: 'Develops Nurofin\'s Android applications with a focus on performance and seamless UX. Leads AI-powered voice support features, secure API integrations, and real-time data handling for scalable financial operations.',
   },
   {
-    name: 'Roslien',
-    role: 'Frontend & UX',
-    photo: '/images/team/roslien.jpg',
-    bio: 'Drives the user experience for the Nurofin Merchant Dashboard — delivering clean, responsive interfaces built with React, Next.js, and Tailwind CSS for complex financial workflows.',
+    name: 'Muneesha',
+    role: 'Flutter & Full-Stack',
+    photo: '/images/team/muneesha.jpg',
+    bio: 'Flutter developer on BuildTrack, our construction management app. Joined mid-development and built most of its screens, while owning front-end fixes, back-end integration, and end-to-end testing for a smooth, stable experience.',
   },
 ]
 
@@ -159,8 +159,8 @@ export default function AboutPage() {
                   }
                 </div>
                 <h3 className="team-card__name">{p.name}</h3>
-                <span className="team-card__role">{p.role}</span>
-                <p className="team-card__bio">{p.bio}</p>
+                {p.role && <span className="team-card__role">{p.role}</span>}
+                {p.bio && <p className="team-card__bio">{p.bio}</p>}
               </div>
             ))}
           </div>
