@@ -579,7 +579,7 @@ a.nav__dropdown-item .nav__dropdown-title {
 
 .products__grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 1px;
   background: var(--border);
   border: 1px solid var(--border);
