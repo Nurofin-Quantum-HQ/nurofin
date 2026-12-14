@@ -12,7 +12,7 @@ const products = [
   },
   {
     status: 'live',
-    icon: '/images/icons/buildtrack.jpg',
+    icon: '/images/icons/buildtrack.png',
     title: 'Build Track',
     subtitle: 'Construction Management Platform',
     body: 'Track materials, labour, equipment, budgets, and project progress in real time — giving developers and contractors complete visibility from foundation to handover.',
